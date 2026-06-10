@@ -36,6 +36,11 @@ Proje çıktısı olarak hazırlanan yönetim paneli, karar vericilere şu kriti
 
 ---
 
+
+## 📬 İletişim
+Bu proje ile ilgili sorularınız veya önerileriniz için benimle [LinkedIn profilim](https://www.linkedin.com/in/deniz-bal-64838b225) üzerinden iletişime geçebilirsiniz.
+
+---
 ## 📂 Dosya Yapısı
 
 ```text
@@ -46,6 +51,3 @@ Proje çıktısı olarak hazırlanan yönetim paneli, karar vericilere şu kriti
 ├── Assets/
 │   └── dashboard_preview.png   # Dashboard Ekran Görüntüsü
 └── README.md                   # Proje Açıklama Dokümanı
----
-## 📬 İletişim
-Bu proje ile ilgili sorularınız veya önerileriniz için benimle [LinkedIn profilim](https://www.linkedin.com/in/deniz-bal-64838b225) üzerinden iletişime geçebilirsiniz.
