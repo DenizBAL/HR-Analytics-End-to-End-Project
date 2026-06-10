@@ -32,6 +32,8 @@ Proje çıktısı olarak hazırlanan yönetim paneli, karar vericilere şu kriti
 1. **İnsan Gücü Analizi:** Şirkette aktif olarak çalışan 1,470 personelin toplam maaş maliyeti **163M** seviyesindedir. Genel işten ayrılma oranı **%16** olarak gerçekleşmiştir.
 2. **Yüksek İstifa Riski Taşıyanlar:** Son terfi tarihinden itibaren uzun süre geçmiş ve iş tatmini (Job Satisfaction) kritik seviyede düşük olan **625 çalışan** yüksek risk grubunda etiketlenmiştir. Bu veri, İK departmanının doğrudan proaktif aksiyon almasını tetikler.
 
+![Dashboard Preview](Assets/dashboard_preview.png)
+
 ---
 
 ## 📂 Dosya Yapısı
@@ -44,3 +46,6 @@ Proje çıktısı olarak hazırlanan yönetim paneli, karar vericilere şu kriti
 ├── Assets/
 │   └── dashboard_preview.png   # Dashboard Ekran Görüntüsü
 └── README.md                   # Proje Açıklama Dokümanı
+---
+## 📬 İletişim
+Bu proje ile ilgili sorularınız veya önerileriniz için benimle [LinkedIn profilim](https://www.linkedin.com/in/deniz-bal-64838b225) üzerinden iletişime geçebilirsiniz.
